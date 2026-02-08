@@ -185,24 +185,40 @@
   font-display: swap;
 }
 
-
-/* ==========================================================================
-   Knockout — Display / Attract Font (Marketing)
-   Used for attract-level headlines (display-xl through display-sm).
-   NOTE: Knockout font files are not yet included in this repo.
-   Add Knockout .woff/.woff2 files and uncomment when available.
-   ========================================================================== */
-
-/*
+/* Circular Mono — monospace variant (subset WOFF + full WOFF2) */
 @font-face {
-  font-family: 'Knockout';
-  src: url('../fonts/Knockout/Knockout-50.woff2') format('woff2'),
-       url('../fonts/Knockout/Knockout-50.woff') format('woff');
+  font-family: 'Circular Mono';
+  src: url('../fonts/Circular/CircularXXMonoWeb-Regular.woff2') format('woff2'),
+       url('../fonts/Circular/CircularXXMonoWeb-Regular.woff') format('woff');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
-*/
+
+@font-face {
+  font-family: 'Circular Mono Sub';
+  src: url('../fonts/Circular/CircularXXMonoSub-Regular.woff2') format('woff2'),
+       url('../fonts/Circular/CircularXXMonoSub-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Knockout — Display / Attract Font (Marketing)
+   Used for attract-level headlines (display-xl through display-sm).
+   Knockout 50 (Welterweight) — cap-height ratio 0.6660, scale factor
+   1.0646 relative to Circular for optically matched sizing.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Knockout';
+  src: url('../fonts/Knockout/Knockout-50.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 
 /* ==========================================================================
