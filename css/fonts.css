@@ -1,16 +1,544 @@
 /*
  * higharc-webfonts
+ * https://marcminor.github.io/higharc-webfonts/
  *
- * Add @font-face declarations here as fonts are added to the repo.
+ * Font-face declarations for the Higharc Foundation Design System.
+ * Font-family names and weight mappings match the existing product codebase.
  *
- * Example:
- *
- * @font-face {
- *   font-family: 'MyFont';
- *   src: url('../fonts/myfont/myfont-regular.woff2') format('woff2'),
- *        url('../fonts/myfont/myfont-regular.woff') format('woff');
- *   font-weight: 400;
- *   font-style: normal;
- *   font-display: swap;
- * }
+ * Circular font files are licensed for use on higharc.com and its subdomains.
+ * See individual font directories for license details (OFL, etc.).
  */
+
+
+/* ==========================================================================
+   Circular — Primary UI & Marketing Font
+   Weights: 300 (Regular), 400 (Book), 500 (Medium), 600 (Bold),
+            700 (Black), 900 (Extra Black)
+   ========================================================================== */
+
+/* Circular Regular (300) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-RegularSubset.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-ItalicSubset.woff') format('woff');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Book (400) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-BookSubset.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-BookItalicSubset.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Medium (500) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-MediumSubset.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-MediumItalicSubset.woff') format('woff');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Bold (600) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-BoldSubset.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-BoldItalicSubset.woff') format('woff');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Black (700) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-BlackSubset.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-BlackItalicSubset.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Extra Black (900) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-ExtraBlackSubset.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-ExtraBlackItalicSubset.woff') format('woff');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Thin (100) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-ThinSubset.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-ThinItalicSubset.woff') format('woff');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular Light (200) */
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-LightSubset.woff') format('woff');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular';
+  src: url('../fonts/Circular/CircularXXSub-LightItalicSubset.woff') format('woff');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Circular — full OTF files (for PDF/canvas rendering) */
+@font-face {
+  font-family: 'Circular Full';
+  src: url('../fonts/Circular/Circular.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular Full';
+  src: url('../fonts/Circular/CircularBook.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular Full';
+  src: url('../fonts/Circular/CircularMedium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circular Full';
+  src: url('../fonts/Circular/CircularBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Knockout — Display / Attract Font (Marketing)
+   Used for attract-level headlines (display-xl through display-sm).
+   NOTE: Knockout font files are not yet included in this repo.
+   Add Knockout .woff/.woff2 files and uncomment when available.
+   ========================================================================== */
+
+/*
+@font-face {
+  font-family: 'Knockout';
+  src: url('../fonts/Knockout/Knockout-50.woff2') format('woff2'),
+       url('../fonts/Knockout/Knockout-50.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+
+/* ==========================================================================
+   Px Grotesk — Secondary / Legacy Font
+   Weights: 100 (Thin), 300 (Light), 400 (Regular), 600 (Bold), 700 (Black)
+   ========================================================================== */
+
+/* Px Grotesk Thin (100) */
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Thin.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Thin-Italic.woff') format('woff');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Px Grotesk Light (200) */
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Light.woff') format('woff');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Light-Italic.woff') format('woff');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Px Grotesk Regular (300) */
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Regular.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Italic.woff') format('woff');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Px Grotesk Bold (600) */
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Bold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Bold-Italic.woff') format('woff');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Px Grotesk Black (700) */
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Black.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk';
+  src: url('../fonts/Px-Grotesk/Px-Grotesk-Black-Italic.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Px Grotesk Mono — Monospace Font
+   Weights: 300 (Regular), 600 (Bold)
+   ========================================================================== */
+
+/* Px Grotesk Mono Light (200) */
+@font-face {
+  font-family: 'Px Grotesk Mono';
+  src: url('../fonts/Px-Grotesk-Mono/Px-Grotesk-Mono-Light.woff') format('woff');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk Mono';
+  src: url('../fonts/Px-Grotesk-Mono/Px-Grotesk-Mono-Light-Italic.woff') format('woff');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Px Grotesk Mono Regular (300) */
+@font-face {
+  font-family: 'Px Grotesk Mono';
+  src: url('../fonts/Px-Grotesk-Mono/Px-Grotesk-Mono-Regular.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk Mono';
+  src: url('../fonts/Px-Grotesk-Mono/Px-Grotesk-Mono-Italic.woff') format('woff');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Px Grotesk Mono Bold (600) */
+@font-face {
+  font-family: 'Px Grotesk Mono';
+  src: url('../fonts/Px-Grotesk-Mono/Px-Grotesk-Mono-Bold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Px Grotesk Mono';
+  src: url('../fonts/Px-Grotesk-Mono/Px-Grotesk-Mono-Bold-Italic.woff') format('woff');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Programme — Plan Set / Document Font
+   Weights: 300 (Light), 400 (Regular), 700 (Bold)
+   ========================================================================== */
+
+/* Programme Light */
+@font-face {
+  font-family: 'Programme';
+  src: url('../fonts/Programme/Programme-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Programme';
+  src: url('../fonts/Programme/Programme-Light-Italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Programme Regular */
+@font-face {
+  font-family: 'Programme';
+  src: url('../fonts/Programme/Programme-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Programme';
+  src: url('../fonts/Programme/Programme-Regular-Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Programme Bold */
+@font-face {
+  font-family: 'Programme';
+  src: url('../fonts/Programme/Programme-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Programme';
+  src: url('../fonts/Programme/Programme-Bold-Italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Arial — Plan Set / Document Font
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Arial';
+  src: url('../fonts/Arial/ARIAL.TTF') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial';
+  src: url('../fonts/Arial/ARIALBD.TTF') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial';
+  src: url('../fonts/Arial/ARIALBI.TTF') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/Arial/ARIALN.TTF') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/Arial/ARIALNB.TTF') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial';
+  src: url('../fonts/Arial/ArialMdm.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial';
+  src: url('../fonts/Arial/ArialMdmItl.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Arial Black';
+  src: url('../fonts/Arial/ARIALBLACKITALIC.TTF') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Open Sans — Plan Set / Document Font (Sans Serif)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../fonts/Open_Sans/OpenSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   PT Sans Narrow — Plan Set / Document Font (Sans Serif Narrow)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'PT Sans Narrow';
+  src: url('../fonts/PT_Sans_Narrow/PTSansNarrow-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Coming Soon — Plan Set / Document Font (Architectural)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Coming Soon';
+  src: url('../fonts/Coming_Soon/ComingSoon-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Courier Prime — Plan Set / Document Font (Monospace)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Courier Prime';
+  src: url('../fonts/Courier_Prime/CourierPrime-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Source Serif 4 — Plan Set / Document Font (Serif)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('../fonts/Source_Serif_4/SourceSerif4-Regular.ttf.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
